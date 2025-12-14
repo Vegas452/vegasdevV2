@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>vegasdev</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phakaphop | All Bot Discord</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link href="https://ianlunn.github.io/Hover/css/hover.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: "Kanit", sans-serif; 
+        }
+        
+        #myVideo {
+            position: fixed;
+            min-width: 100%;
+            min-height: 100%;
+            
+            /* 🖼️ URL ภาพพื้นหลัง (ที่เบลอ) */
+            background-image: url('https://media.discordapp.net/attachments/1319110689549455401/1427180703971541103/Screenshot_2025-10-09_164507.png?ex=693faa1b&is=693e589b&hm=34c2407b38f9bb3486b1e5bba7545957a65c2963fb528f27740fe7ccd5476a05&=&format=webp&quality=lossless&width=1669&height=856'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            
+            /* 🖼️ ระดับความเบลอ */
+            filter: blur(5px); 
+        }
+        
+        .img-content {
+            color: #fff; 
+            position: absolute !important;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .ml13 {
+            font-size: 4em; 
+            font-weight: 700;
+            color: rgb(255, 255, 255);
+        }
+
+        /* ------------------------------------ */
+        /* ✅ ปรับ Responsive สำหรับมือถือ (ใหม่) */
+        /* ------------------------------------ */
+        @media (max-width: 768px) {
+            /* 1. ปรับขนาดตัวอักษร H1 (ต้อนรับ) ให้เล็กลง */
+            .ml13 {
+                font-size: 2.2em; /* เล็กกว่าเดิมเล็กน้อย */
+            }
+
+            /* 2. ปรับขนาด Font ของข้อความหมุน (wrap) ให้เล็กลง */
+            .txt-rotate .wrap {
+                font-size: 0.8em; /* เล็กกว่าเดิม */
+            }
+
+            /* 3. ปรับขนาดรูปโปรไฟล์ให้เล็กลงเล็กน้อย */
+            .img-content img {
+                width: 150px !important;
+            }
+
+            /* 4. ปรับ Layout ของ Social Links: ให้แสดงเป็นแถวได้สวยงาม */
+            .content-social > div {
+                display: flex;
+                flex-wrap: wrap; /* ให้ไอคอนขึ้นบรรทัดใหม่เมื่อไม่พอ */
+                justify-content: center;
+                gap: 8px; /* ปรับระยะห่างระหว่างปุ่มให้พอดี */
+            }
+            
+            /* 5. ปรับตำแหน่งของแถบ Social (content-social จะอยู่ด้านล่าง) */
+            .content-social {
+                padding-bottom: 25px; /* เพิ่มระยะห่างจากขอบล่าง */
+                padding-left: 5px;
+                padding-right: 5px;
+            }
+
+            /* 6. ปรับขนาดไอคอนบนมือถือ */
+            .content-social i {
+                font-size: 1.8rem !important; /* ไอคอนเล็กลงเล็กน้อย */
+            }
+            .content-social .btn {
+                padding: 10px 10px; /* ลด Padding ของปุ่มลง */
+            }
+        }
+        
+    </style>
+</head>
+
+<body id="body">
+    <div class="content">
+        <div id="myVideo" alt="Background"></div> 
+        
+        <div class="text-center img-content">
+            <img style="width: 200px; border-radius: 100%; animation-name: hvr-bob-float, hvr-bob; animation-duration: .3s, 1.5s; animation-delay: 0s, .3s; animation-timing-function: ease-out, ease-in-out; animation-iteration-count: 1, infinite; animation-fill-mode: forwards; animation-direction: normal, alternate;" 
+                 src="https://media.discordapp.net/attachments/1359187203284013288/1439599268645306519/9206ebd80590ab43.jpg?ex=694004cc&is=693eb34c&hm=4eafea5e0873519d3ea1a7b57eccfa69da3a47a7dd3eebee06e1877500a3aa4e&=&format=webp&width=960&height=960" 
+                 alt="Artist">
+            
+            <div>
+                <h1 class="ml13">
+                    <span class="letter">สวัสดี! เข้ามาเยี่ยมชมผลงานได้เลย!</span>
+                </h1>
+            </div>
+
+            <div>
+                <center data-aos="fade-up" data-aos-delay="800" data-aos-duration="500">
+                    <hr style="width: 14%; height: 5px; margin-top: 10px;">
+                </center>
+                <div data-aos="fade-up" data-aos-delay="1000" data-aos-duration="500">
+                    <span class="txt-rotate" data-period="2000" 
+                          data-rotate='["DISCORD: Zettqueuex#8888","Phakaphop | All Bot discord | Mirax", "THAILAND: บริการขาย sourcecode"]'>
+                        <span class="wrap">นี่คือเว็บWebของเวกัส ใช้สำหรับการโอนเงินจ่ายค่าของที่สั่งจากร้านผม หรือเข้ามาดูช่องทางต่างๆได้คับ!</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-social">
+        <div>
+            <a href="https://github.com/Vegas452" target="_blank" class="btn hvr-buzz"><i class="bi bi-github" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://discord.gg/vPFYqvuW4B" target="_blank" class="btn hvr-buzz"><i class="bi bi-discord" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://youtube.com/@kw.m_i?si=ybPuFdzAoiDnTVWI" target="_blank" class="btn hvr-buzz"><i class="bi bi-youtube" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://www.instagram.com/inwza_k7?igsh=a3RvanRvanZnb3Fu" target="_blank" class="btn hvr-buzz"><i class="bi bi-instagram" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://www.tiktok.com/@inwza_k7?_r=1&_t=ZS-92DU6Q8nSMK" target="_blank" class="btn hvr-buzz"><i class="bi bi-tiktok" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://media.discordapp.net/attachments/1433108339213996093/1433110098883907744/Sanai_.png?ex=693f7b89&is=693e2a09&hm=14cab5b97e0edea7abd608e7e77744458469626e34e876fedc7f541605817dc3&=&format=webp&quality=lossless&width=960&height=960" target="_blank" class="btn hvr-buzz"><i class="bi bi-qr-code" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://media.discordapp.net/attachments/1433108339213996093/1433110348210110504/Sanai_.png?ex=693f7bc4&is=693e2a44&hm=e1e4c3c9477b20ddb2cd386c45dd2bc3f8c425f466c48facf7cdd7700c8d51a0&=&format=webp&quality=lossless&width=960&height=960" target="_blank" class="btn hvr-buzz"><i class="bi bi-wallet2" style="color:white;font-size:2rem;"></i></a>
+            
+            <a href="https://ezdn.app/mvpm16k" target="_blank" class="btn hvr-buzz"><i class="bi bi-cash-stack" style="color:white;font-size:2rem;"></i></a>
+            
+        </div>
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        var audio = new Audio("https://discord.com/channels/@me/1135479224078180362/1135733859338698773");
+        $("#body").click(function() {
+            audio.play();
+            audio.volume = 1.00 
+        });
+        
+        AOS.init();
+        var textWrapper = document.querySelector('.ml13 ');
+        textWrapper.innerHTML = textWrapper.textContent.replace(/\S/g, "<span class='letter '>$&</span>");
+
+        anime.timeline({ loop: false })
+            .add({
+                targets: '.ml13 .letter ',
+                translateY: [100, 0],
+                translateZ: 0,
+                opacity: [0, 1],
+                easing: "easeOutExpo",
+                duration: 1400,
+                delay: (el, i) => 300 + 30 * i
+            });
+            
+        window.onload = function() {
+            var elements = document.getElementsByClassName('txt-rotate');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-rotate');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtRotate(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".txt-rotate > .wrap { border-right: 0.08em solid #666 }";
+            document.body.appendChild(css);
+        };
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
